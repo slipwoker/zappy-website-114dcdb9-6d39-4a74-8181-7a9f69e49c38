@@ -1,0 +1,53 @@
+# דרום השרון — Generative Engine Optimization Map
+
+> A ספורט וכדורגל business.
+
+---
+
+## Pages
+
+### Home
+https://-114dcdb9.zappy5.app
+
+### About
+https://-114dcdb9.zappy5.app/about
+
+### How It Works
+https://-114dcdb9.zappy5.app/how-it-works
+
+### Contact
+https://-114dcdb9.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-114dcdb9.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-114dcdb9.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-114dcdb9.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About דרום השרון
+דרום השרון is a business in the ספורט וכדורגל industry.
+
+## Target Audience
+ילדים ושחקני כדורגל צעירים
+
+## Industry
+ספורט וכדורגל
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-114dcdb9.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-114dcdb9.zappy5.app/robots.txt
